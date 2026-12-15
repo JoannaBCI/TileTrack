@@ -8,8 +8,6 @@ TileTrack is a plugin for ImageJ/Fiji that automates per-cell quantification of 
 
 It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose segmentation to identify individual cells across paired MTG (ch00) and TMRM (ch01) images, measure single-cell fluorescence intensities and TMRM/MTG ratios, and compile condition-level statistics into GraphPad Prism-ready Excel workbooks.
 
-This plugin was developed in the Sergey M. Bezrukov Lab at NICHD, NIH, automating the TMRM-MTG TileScan analysis pipeline created by Dr. Megha Rajendran, Ph.D.
-
 <br />
 <img src="assets/features.jpg" alt="Features" width="100%" />
 
@@ -29,6 +27,10 @@ Please refer to the **TileTrack Manual** (included in this repository) for insta
 <br />
 <img src="assets/acknowledgements.jpg" alt="Acknowledgements" width="100%" />
 
-* Based on the TMRM-MTG TileScan pipeline by **Dr. Megha Rajendran, Ph.D.**
-* Compatible with Windows and macOS, with automatic one-time Cellpose setup on macOS
-* Developed by Joanna Jebasingh ([@JoannaBCI](https://github.com)), NIH Postbac, in the [Sergey M. Bezrukov Lab](https://nih.gov), NICHD, NIH
+This plugin was developed by Joanna Jebasingh (NIH Postbac and programmer) in the Sergey M. Bezrukov Lab at NICHD, NIH, automating the TMRM-MTG TileScan analysis pipeline created by Dr. Megha Rajendran, Ph.D.
+
+Cell segmentation uses [Cellpose](https://github.com/MouseLand/cellpose) (cyto3 model). If you use TileTrack, please cite Cellpose:
+
+> Stringer, C., Wang, T., Michaelos, M. & Pachitariu, M. Cellpose: a generalist algorithm for cellular segmentation. *Nature Methods* 18, 100-106 (2021). https://doi.org/10.1038/s41592-020-01018-x
+
+> Stringer, C. & Pachitariu, M. Cellpose3: one-click image restoration for improved cellular segmentation. *Nature Methods* 22, 592-599 (2025). https://doi.org/10.1038/s41592-025-02595-5
