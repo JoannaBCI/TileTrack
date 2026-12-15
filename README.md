@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpg" alt="TileTrack" width="100%" />
+<img src="assets/banner.jpg" alt="TileTrack" width="100%" />
 
 </div>
 
