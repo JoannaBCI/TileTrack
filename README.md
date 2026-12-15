@@ -10,8 +10,7 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose
 
 This plugin was developed in the Sergey M. Bezrukov Lab at NICHD, NIH, automating the TMRM-MTG TileScan analysis pipeline created by Dr. Megha Rajendran, Ph.D.
 
-## Features
-
+### Features
 * Recursively scans experiment folders and subdirectories for paired `ch00` (MTG) and `ch01` (TMRM) TileScan TIFFs while automatically skipping `Analysis` directories
 * Generates Max Intensity and Sum Slices Z-projections with rolling-ball background subtraction, combining channels into Gaussian-blurred composite masks for cell detection
 * Runs batch Cellpose segmentation (`cyto3` or `cpsam`) with configurable cell diameter, flow threshold, minimum cell size, and compute backend (Intel OpenVINO, NVIDIA CUDA, Apple MPS, or CPU)
@@ -20,15 +19,11 @@ This plugin was developed in the Sergey M. Bezrukov Lab at NICHD, NIH, automatin
 * Parses experimental conditions and replicates from folder paths or filenames (e.g., `A6_R2`, `Position1`)
 * Aggregates replicate and condition averages with standard deviations into `SUMMARY_STATS.xlsx` (`Per_Cell`, `Replicate_Means`, and `By_Condition` sheets with embedded bar charts formatted for GraphPad Prism) via a drag-and-drop CSV report launcher
 
-## Download
-
+### Download
+Please refer to the **TileTrack Manual** (included in this repository) for installation instructions, Python/Cellpose setup, and step-by-step usage guidance.
 Download the latest **`TileTrack_.jar`** directly from this repository (click `TileTrack_.jar` in the file list above and select **Download raw file**, or download from the [Releases](https://github.com) page).
 
-## Usage & Documentation
-
-Please refer to the **TileTrack Manual** (included in this repository) for installation instructions, Python/Cellpose setup, and step-by-step usage guidance.
-
-## Notes
+### Acknowledgements
 
 * Developed by Joanna Jebasingh ([@JoannaBCI](https://github.com)), NIH Postbac, in the [Sergey M. Bezrukov Lab](https://nih.gov), Section on Molecular Analysis of Biomolecular Interactions, NICHD, NIH.
 * Based on the TMRM-MTG TileScan pipeline by **Dr. Megha Rajendran, Ph.D.**
