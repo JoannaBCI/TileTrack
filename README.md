@@ -8,7 +8,7 @@
 
 </div>
 
-Point it at a folder of TileScan TIFFs. Get per-cell TMRM/MTG measurements and a Prism-ready Excel summary. Built at the NIH for our lab and other NIH researchers.
+Point it at a folder of TileScan TIFFs. Get per-cell TMRM/MTG measurements and a Prism-ready Excel summary. Built in the Bezrukov Lab at NICHD, NIH, for our lab and other NIH researchers.
 
 ## Install
 
@@ -16,7 +16,7 @@ Point it at a folder of TileScan TIFFs. Get per-cell TMRM/MTG measurements and a
 2. Restart, then open **Plugins > TileTrack**
 3. Click **Make Report**
 
-**Needs:** Fiji or ImageJ, Python with [Cellpose](https://github.com/MouseLab/cellpose), and `pip install pandas openpyxl` for reports. On macOS, TileTrack offers to install Cellpose for you. On a managed NIH machine, you may need IT approval.
+**Needs:** Fiji or ImageJ, Python with [Cellpose](https://github.com/MouseLand/cellpose), and `pip install pandas openpyxl` for reports. On macOS, TileTrack offers to install Cellpose for you. On a managed NIH machine, you may need IT approval.
 
 ## Your data
 
@@ -44,5 +44,8 @@ Cellpose cyto3. Defaults: diameter 30 px, flow threshold 0.2, min size 15 px, ba
 
 ## Credits
 
-**Joanna Jebasingh** ([@JoannaBCI](https://github.com/JoannaBCI)), NIH Postbac. Pipeline macro by Megha.
+Developed by **Joanna Jebasingh** ([@JoannaBCI](https://github.com/JoannaBCI)), NIH Postbac, in the [Sergey M. Bezrukov Lab](https://www.nichd.nih.gov/research/atNICHD/Investigators/bezrukov), Section on Molecular Analysis of Biomolecular Interactions, NICHD.
+
+Based on the TMRM-MTG TileScan pipeline by **Megha Rajendran**.
+
 Feedback: use **Give Feedback** in the plugin or open an issue.
