@@ -23,7 +23,7 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose
 <img src="assets/download.jpg" alt="Download" width="100%" />
 
 * Requires [Fiji](https://fiji.sc) or [ImageJ](https://imagej.net), Python with [Cellpose](https://github.com), and an Excel viewer for reports
-* Refer to the **TileTrack Manual**  for installation steps, Python/Cellpose setup, and usage guidance
+* Refer to the [TileTrack Manual](TileTrack_Manual.pdf) for installation steps, Python/Cellpose setup, and usage guidance
 * Download the latest `TileTrack_.jar` by selecting it in the file list above and clicking **Download raw file**, or from the [Releases](../../releases) page
 
 
