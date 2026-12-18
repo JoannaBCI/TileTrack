@@ -22,8 +22,9 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose
 <br />
 <img src="assets/download.jpg" alt="Download" width="100%" />
 
-* Requires [Fiji](https://fiji.sc) or [ImageJ](https://imagej.net), Python with [Cellpose](https://github.com), and an Excel viewer for reports
-* Refer to the [TileTrack Manual](TileTrack%20Manual.pdf) for installation steps, Python/Cellpose setup, and usage guidance
+* Requires [Fiji](https://fiji.sc) or [ImageJ](https://imagej.net) and an Excel viewer for reports
+* No Python install needed: on first run, TileTrack sets up [Cellpose](https://github.com/MouseLand/cellpose) automatically (one time, about 5 to 10 minutes, no admin rights required)
+* Refer to the [TileTrack Manual](TileTrack%20Manual.pdf) for installation steps, first-run setup, and usage guidance
 * Download the latest `TileTrack_.jar` by selecting it in the file list above and clicking **Download raw file**, or from the [Releases](../../releases) page
 
 
