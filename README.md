@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="TileTrack" width="100%" />
+<img width="2048" height="512" alt="banner" src="https://github.com/user-attachments/assets/5cf07156-04b5-4a7f-8031-444dd2068204" />
 
 </div>
 
@@ -9,7 +9,8 @@ TileTrack is a plugin for ImageJ/Fiji that automates per-cell quantification of 
 It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose segmentation to identify individual cells across paired MTG (ch00) and TMRM (ch01) images, measure single-cell fluorescence intensities and TMRM/MTG ratios, and compile condition-level statistics into GraphPad Prism-ready Excel workbooks.
 
 <br />
-<img src="assets/features.jpg" alt="Features" width="100%" />
+<img width="2816" height="352" alt="features" src="https://github.com/user-attachments/assets/6f4e794f-f9ab-4bd7-93c6-6768b9fd850f" />
+
 
 * Recursively scans folders for paired MTG and TMRM TileScan images
 * Exports ImageJ ROI sets and optional RGB overlays for visual QC
@@ -20,7 +21,8 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose
 * Compiles replicate and condition statistics into GraphPad Prism-ready Excel workbooks
 
 <br />
-<img src="assets/download.jpg" alt="Download" width="100%" />
+<img width="2816" height="352" alt="download" src="https://github.com/user-attachments/assets/42754d7f-46af-41b2-ab6f-9258225e8959" />
+
 
 * Requires [Fiji](https://fiji.sc) or [ImageJ](https://imagej.net) and an Excel viewer for reports
 * No Python install needed: on first run, TileTrack sets up [Cellpose](https://github.com/MouseLand/cellpose) automatically (one time, about 5 to 10 minutes, no admin rights required)
@@ -29,7 +31,8 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose
 
 
 <br />
-<img src="assets/acknowledgements.jpg" alt="Acknowledgements" width="100%" />
+<img width="2816" height="352" alt="acknowledgements" src="https://github.com/user-attachments/assets/56aee1d1-c112-4e41-86c4-7cf887eee0d7" />
+
 
 This plugin was developed by Joanna Jebasingh (NIH Postbac and programmer) in the Sergey M. Bezrukov Lab at NICHD, NIH, automating the TMRM-MTG TileScan analysis pipeline created by Dr. Megha Rajendran, Ph.D.
 
