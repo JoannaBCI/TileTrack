@@ -34,7 +34,7 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with batch Cellpose
 <img width="2816" height="352" alt="acknowledgements" src="https://github.com/user-attachments/assets/56aee1d1-c112-4e41-86c4-7cf887eee0d7" />
 
 
-This plugin was developed by Joanna Jebasingh (NIH Postbac and programmer) in the Sergey M. Bezrukov Lab at NICHD, NIH, automating the TMRM-MTG TileScan analysis pipeline created by Dr. Megha Rajendran, Ph.D.
+This plugin was developed by Joanna Jebasingh (NIH Postbac) in the Sergey M. Bezrukov Lab at NICHD, NIH, automating the TMRM-MTG TileScan analysis pipeline created by Dr. Megha Rajendran, Ph.D.
 
 Cell segmentation uses [Cellpose](https://github.com/MouseLand/cellpose) (cyto3 model). If you use TileTrack, please cite Cellpose:
 
